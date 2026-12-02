@@ -1,6 +1,6 @@
 {
-  "versionCode": 283,
-  "versionName": "2.83",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.83/obbligato-2.83.apk",
-  "notes": "**Collections.** A new Collections button in the Library lists each book that has a contents list, with its pieces underneath in page order; tap a piece to open the book there. Hymnal and Collection are now built-in tags, always in your tag lists, with an i that explains what each does. The Filter menu can hide collection pieces from A-Z and search.\n\n**Contents and bookmarks.** Tapping a piece in a book's contents opens it straight away; Rename and Remove are behind Edit. Bookmark lists can be sorted A-Z or by page, and each PDF remembers its choice. Page numbers everywhere now follow the book's own numbering.\n\n**Links.** When you set where a link goes, Choose a bookmark lists the target's bookmarks by name, so you don't need the page number.\n\n**Playlists.** A row that starts at a piece inside a book, or at a hymn, plays only that piece and then goes on to the next row.\n\n**Dual Mode.** Newly imported pieces now reach the slave reliably. A MobileSheets song that shares its PDF with another becomes one piece with both songs' markings."
+  "versionCode": 284,
+  "versionName": "2.84",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.84/obbligato-2.84.apk",
+  "notes": "**Bookmarks.** Picking a bookmark, a contents entry or a hymn number now takes you out of edit mode, so you land on the page ready to play."
 }
