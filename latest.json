@@ -1,6 +1,6 @@
 {
-  "versionCode": 284,
-  "versionName": "2.84",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.84/obbligato-2.84.apk",
-  "notes": "**Bookmarks.** Picking a bookmark, a contents entry or a hymn number now takes you out of edit mode, so you land on the page ready to play."
+  "versionCode": 285,
+  "versionName": "2.85",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.85/obbligato-2.85.apk",
+  "notes": "**Eraser.** The eraser only takes a line it actually crosses, so it no longer grabs the lines next to it in tight spaces. Recolour works the same way.\n\n**Starting sizes.** Settings now has a starting size for each stamp (piston, pedal, bowing, note and IPA) alongside the pen and highlighter."
 }
