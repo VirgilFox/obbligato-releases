@@ -1,6 +1,6 @@
 {
-  "versionCode": 286,
-  "versionName": "2.86",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.86/obbligato-2.86.apk",
-  "notes": "**1x page turn.** The 1x button now shows its change straight away in edit mode. Before, a tap worked but the button looked unchanged until you left edit mode.\n\n**Also in 2.85:** the eraser only takes a line it actually crosses, and Settings has a starting size for each stamp."
+  "versionCode": 287,
+  "versionName": "2.87",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.87/obbligato-2.87.apk",
+  "notes": "Tapping a note or rest you've already placed now has a Size row, so you can make it smaller or larger without deleting it."
 }
