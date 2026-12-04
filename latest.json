@@ -1,6 +1,6 @@
 {
-  "versionCode": 287,
-  "versionName": "2.87",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.87/obbligato-2.87.apk",
-  "notes": "Tapping a note or rest you've already placed now has a Size row, so you can make it smaller or larger without deleting it."
+  "versionCode": 288,
+  "versionName": "2.88",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.88/obbligato-2.88.apk",
+  "notes": "Exporting a long piece to PDF no longer runs the tablet out of memory and crashes. The status line shows which page it is on, and a failed export no longer leaves an empty file."
 }
