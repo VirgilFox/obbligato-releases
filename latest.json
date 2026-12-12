@@ -1,6 +1,6 @@
 {
-  "versionCode": 291,
-  "versionName": "2.91",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.91/obbligato-2.91.apk",
-  "notes": "The top of the Dual Mode menu is easier to read: this tablet's role in large type, each paired tablet on its own line, and a centred \"This tablet\" heading over the role buttons. In the Library list, the page count no longer crowds the ⋯ button."
+  "versionCode": 292,
+  "versionName": "2.92",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.92/obbligato-2.92.apk",
+  "notes": "Collection contents now travel both ways in Library Sync: entries added, renamed or removed on the Samsung tablet arrive here too. The eraser reaches a little further past the ink, so thin lines are easier to catch."
 }
