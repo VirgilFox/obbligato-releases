@@ -1,6 +1,6 @@
 {
-  "versionCode": 289,
-  "versionName": "2.89",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.89/obbligato-2.89.apk",
-  "notes": "The free version now holds 10 pieces instead of 7, the same as the Play Store version. The License window has a Buy button that opens the checkout on obbligatoapp.com."
+  "versionCode": 290,
+  "versionName": "2.90",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.90/obbligato-2.90.apk",
+  "notes": "The Dual Mode menu is now a set of picture buttons. Under \"This tablet:\", choose Left / Master, Right / Slave or Third screen; the bold page in each picture is the one this tablet shows. Pairing, forgetting and turning Dual Mode off have their own buttons below."
 }
