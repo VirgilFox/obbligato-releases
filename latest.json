@@ -1,6 +1,6 @@
 {
-  "versionCode": 290,
-  "versionName": "2.90",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.90/obbligato-2.90.apk",
-  "notes": "The Dual Mode menu is now a set of picture buttons. Under \"This tablet:\", choose Left / Master, Right / Slave or Third screen; the bold page in each picture is the one this tablet shows. Pairing, forgetting and turning Dual Mode off have their own buttons below."
+  "versionCode": 291,
+  "versionName": "2.91",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.91/obbligato-2.91.apk",
+  "notes": "The top of the Dual Mode menu is easier to read: this tablet's role in large type, each paired tablet on its own line, and a centred \"This tablet\" heading over the role buttons. In the Library list, the page count no longer crowds the ⋯ button."
 }
