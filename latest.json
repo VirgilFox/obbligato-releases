@@ -1,6 +1,6 @@
 {
-  "versionCode": 288,
-  "versionName": "2.88",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.88/obbligato-2.88.apk",
-  "notes": "Exporting a long piece to PDF no longer runs the tablet out of memory and crashes. The status line shows which page it is on, and a failed export no longer leaves an empty file."
+  "versionCode": 289,
+  "versionName": "2.89",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.89/obbligato-2.89.apk",
+  "notes": "The free version now holds 10 pieces instead of 7, the same as the Play Store version. The License window has a Buy button that opens the checkout on obbligatoapp.com."
 }
