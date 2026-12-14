@@ -1,6 +1,6 @@
 {
-  "versionCode": 293,
-  "versionName": "2.93",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.93/obbligato-2.93.apk",
-  "notes": "Obbligato is out of beta: the word BETA is gone from the Library."
+  "versionCode": 294,
+  "versionName": "2.94",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.94/obbligato-2.94.apk",
+  "notes": "Three-screen mode: when the third screen is a Samsung turned sideways, it shows two pages, so the three tablets show four pages at once and a turn moves all four (the turn-mode button cycles 1 to 4 pages)."
 }
