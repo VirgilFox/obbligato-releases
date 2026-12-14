@@ -1,6 +1,6 @@
 {
-  "versionCode": 294,
-  "versionName": "2.94",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.94/obbligato-2.94.apk",
-  "notes": "Three-screen mode: when the third screen is a Samsung turned sideways, it shows two pages, so the three tablets show four pages at once and a turn moves all four (the turn-mode button cycles 1 to 4 pages)."
+  "versionCode": 295,
+  "versionName": "2.95",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.95/obbligato-2.95.apk",
+  "notes": "Two- and three-finger gestures you can set yourself (Settings > Gestures), with separate choices for reading and for edit mode; a two-finger double tap still clears ghosting. New Test versions box in the Library menu: tick it to get test versions early, which also records what the tablet does for troubleshooting. Tab gestures work from either tablet of a pair."
 }
