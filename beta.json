@@ -1,0 +1,6 @@
+{
+  "versionCode": 296,
+  "versionName": "2.96",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.96/obbligato-2.96.apk",
+  "notes": "The two tablets are now called main and secondary, and a third one the tertiary screen. New gesture defaults: while reading, two fingers left and right change tabs, two fingers up opens the library, three fingers up expands open playlists and three fingers down closes all tabs; in edit mode two fingers left and right undo and redo. A single two-finger tap now does nothing unless you set it. Gestures you chose yourself are unchanged."
+}
