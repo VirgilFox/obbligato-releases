@@ -1,6 +1,6 @@
 {
-  "versionCode": 292,
-  "versionName": "2.92",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.92/obbligato-2.92.apk",
-  "notes": "Collection contents now travel both ways in Library Sync: entries added, renamed or removed on the Samsung tablet arrive here too. The eraser reaches a little further past the ink, so thin lines are easier to catch."
+  "versionCode": 293,
+  "versionName": "2.93",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.93/obbligato-2.93.apk",
+  "notes": "Obbligato is out of beta: the word BETA is gone from the Library."
 }
