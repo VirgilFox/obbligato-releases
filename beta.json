@@ -1,6 +1,6 @@
 {
-  "versionCode": 299,
-  "versionName": "2.99",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.99/obbligato-2.99.apk",
-  "notes": "Lines now disappear as soon as the eraser crosses them, instead of only when you lift the pen."
+  "versionCode": 300,
+  "versionName": "3.00",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.00/obbligato-3.00.apk",
+  "notes": "In edit mode, a two-finger tap now switches between the pen and the eraser. The Gestures settings now say plainly which set you are changing: gestures while reading, or gestures in edit mode. If the two-finger tap still does nothing in edit mode, press Reset this set to the defaults in the edit-mode set once."
 }
