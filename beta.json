@@ -1,6 +1,6 @@
 {
-  "versionCode": 298,
-  "versionName": "2.98",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.98/obbligato-2.98.apk",
-  "notes": "The secondary tablet now follows the main tablet's Test versions box, so it never has to leave dual mode to change it. The Gestures screen also explains that the Boox's own three-finger gestures take three fingers first: turn them off in the Boox settings if a three-finger gesture never works."
+  "versionCode": 299,
+  "versionName": "2.99",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.99/obbligato-2.99.apk",
+  "notes": "Lines now disappear as soon as the eraser crosses them, instead of only when you lift the pen."
 }
