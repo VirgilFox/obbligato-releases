@@ -1,6 +1,6 @@
 {
-  "versionCode": 297,
-  "versionName": "2.97",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.97/obbligato-2.97.apk",
-  "notes": "Two fingers up on the secondary tablet now opens the library on the main tablet, like the tab gestures. This test version also records more about three-finger gestures, to find out why they do not work while reading."
+  "versionCode": 298,
+  "versionName": "2.98",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.98/obbligato-2.98.apk",
+  "notes": "The secondary tablet now follows the main tablet's Test versions box, so it never has to leave dual mode to change it. The Gestures screen also explains that the Boox's own three-finger gestures take three fingers first: turn them off in the Boox settings if a three-finger gesture never works."
 }
