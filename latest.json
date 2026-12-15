@@ -1,6 +1,6 @@
 {
-  "versionCode": 295,
-  "versionName": "2.95",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v2.95/obbligato-2.95.apk",
-  "notes": "Two- and three-finger gestures you can set yourself (Settings > Gestures), with separate choices for reading and for edit mode; a two-finger double tap still clears ghosting. New Test versions box in the Library menu: tick it to get test versions early, which also records what the tablet does for troubleshooting. Tab gestures work from either tablet of a pair."
+  "versionCode": 300,
+  "versionName": "3.00",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.00/obbligato-3.00.apk",
+  "notes": "New gesture defaults: in edit mode a two-finger tap switches between pen and eraser, two fingers left and right are undo and redo, and while reading they move between tabs. Lines now disappear as soon as the eraser crosses them. The secondary tablet can open the library and use tab gestures, acting on the main tablet. Paired tablets are now called main and secondary. If a three-finger gesture never works, turn off the Boox's own three-finger gestures in the Boox settings."
 }
