@@ -1,6 +1,6 @@
 {
-  "versionCode": 300,
-  "versionName": "3.00",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.00/obbligato-3.00.apk",
-  "notes": "In edit mode, a two-finger tap now switches between the pen and the eraser. The Gestures settings now say plainly which set you are changing: gestures while reading, or gestures in edit mode. If the two-finger tap still does nothing in edit mode, press Reset this set to the defaults in the edit-mode set once."
+  "versionCode": 304,
+  "versionName": "3.04",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.04/obbligato-3.04.apk",
+  "notes": "Import forScore, in the Library menu: brings in a forScore backup or shared setlists, with your handwriting exactly as you wrote it and setlists as playlists. Picking the pen or eraser with a gesture on the secondary tablet now switches both tablets. The eraser is back to removing ink when you lift the pen."
 }
