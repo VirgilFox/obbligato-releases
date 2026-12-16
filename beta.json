@@ -1,6 +1,6 @@
 {
-  "versionCode": 307,
-  "versionName": "3.07",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.07/obbligato-3.07.apk",
-  "notes": "Ticking Test versions in the Library menu now explains first that test versions may be unstable and that the tablet keeps a troubleshooting record while it is on."
+  "versionCode": 308,
+  "versionName": "3.08",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.08/obbligato-3.08.apk",
+  "notes": "With Test versions on, the troubleshooting record now also covers installing updates."
 }
