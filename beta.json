@@ -1,6 +1,6 @@
 {
-  "versionCode": 310,
-  "versionName": "3.10",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.10/obbligato-3.10.apk",
-  "notes": "When the tablets connect while the main tablet is in the Library, the secondary now shows the Obbligato logo instead of sometimes staying on a piece. With Test versions on, the troubleshooting record also covers Play Protect's checks when an update installs."
+  "versionCode": 311,
+  "versionName": "3.11",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.11/obbligato-3.11.apk",
+  "notes": "A test release for checking how updates install. Nothing else has changed."
 }
