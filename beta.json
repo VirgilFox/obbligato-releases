@@ -1,6 +1,6 @@
 {
-  "versionCode": 304,
-  "versionName": "3.04",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.04/obbligato-3.04.apk",
-  "notes": "Import forScore, in the Library menu: brings in a forScore backup or shared setlists, with your handwriting exactly as you wrote it and setlists as playlists. Picking the pen or eraser with a gesture on the secondary tablet now switches both tablets. The eraser is back to removing ink when you lift the pen."
+  "versionCode": 305,
+  "versionName": "3.05",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.05/obbligato-3.05.apk",
+  "notes": "When a license key is refunded, the app now notices the next time it opens with an internet connection and goes back to the free version. Nothing in your library is deleted. Offline, nothing changes."
 }
