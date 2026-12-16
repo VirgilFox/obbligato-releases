@@ -1,6 +1,6 @@
 {
-  "versionCode": 305,
-  "versionName": "3.05",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.05/obbligato-3.05.apk",
-  "notes": "When a license key is refunded, the app now notices the next time it opens with an internet connection and goes back to the free version. Nothing in your library is deleted. Offline, nothing changes."
+  "versionCode": 306,
+  "versionName": "3.06",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.06/obbligato-3.06.apk",
+  "notes": "A two-finger tap in edit mode no longer sometimes takes you out of edit mode when the fingers land a moment apart. A one-finger tap still leaves edit mode, a quarter of a second later."
 }
