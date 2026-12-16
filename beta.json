@@ -1,6 +1,6 @@
 {
-  "versionCode": 313,
-  "versionName": "3.13",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.13/obbligato-3.13.apk",
-  "notes": "A test release for checking how updates install. Nothing else has changed."
+  "versionCode": 314,
+  "versionName": "3.14",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.14/obbligato-3.14.apk",
+  "notes": "When the tablets connect while the main tablet is in the Library, the secondary keeps showing the Obbligato logo instead of going back to the open piece a moment later."
 }
