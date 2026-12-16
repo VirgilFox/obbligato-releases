@@ -1,6 +1,6 @@
 {
-  "versionCode": 311,
-  "versionName": "3.11",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.11/obbligato-3.11.apk",
-  "notes": "A test release for checking how updates install. Nothing else has changed."
+  "versionCode": 312,
+  "versionName": "3.12",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.12/obbligato-3.12.apk",
+  "notes": "Installing an update with the secondary tablet connected: the main tablet now sends the update to the secondary first and installs its own copy once that is done. Doing both at once could leave the main tablet's update never finishing."
 }
