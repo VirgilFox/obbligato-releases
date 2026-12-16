@@ -1,6 +1,6 @@
 {
-  "versionCode": 306,
-  "versionName": "3.06",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.06/obbligato-3.06.apk",
-  "notes": "A two-finger tap in edit mode no longer sometimes takes you out of edit mode when the fingers land a moment apart. A one-finger tap still leaves edit mode, a quarter of a second later."
+  "versionCode": 307,
+  "versionName": "3.07",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.07/obbligato-3.07.apk",
+  "notes": "Ticking Test versions in the Library menu now explains first that test versions may be unstable and that the tablet keeps a troubleshooting record while it is on."
 }
