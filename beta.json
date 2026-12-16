@@ -1,6 +1,6 @@
 {
-  "versionCode": 308,
-  "versionName": "3.08",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.08/obbligato-3.08.apk",
-  "notes": "With Test versions on, the troubleshooting record now also covers installing updates."
+  "versionCode": 309,
+  "versionName": "3.09",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.09/obbligato-3.09.apk",
+  "notes": "A test release for checking how updates install. Nothing else has changed."
 }
