@@ -1,6 +1,6 @@
 {
-  "versionCode": 318,
-  "versionName": "3.18",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.18/obbligato-318.apk",
-  "notes": "A test build to check that 3.17's update cleanup works. Nothing else has changed."
+  "versionCode": 319,
+  "versionName": "3.19",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.19/obbligato-319.apk",
+  "notes": "Turning the page right after leaving edit mode now works, instead of keeping you in edit mode. A quick two-finger tap in the middle still switches tools."
 }
