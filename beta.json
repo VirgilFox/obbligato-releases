@@ -1,6 +1,6 @@
 {
-  "versionCode": 315,
-  "versionName": "3.15",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.15/obbligato-3.15.apk",
-  "notes": "Another fix for the secondary's logo when the tablets connect while the main tablet is in the Library: a page that was still loading at that moment no longer covers the logo when it finishes."
+  "versionCode": 316,
+  "versionName": "3.16",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.16/obbligato-3.16.apk",
+  "notes": "Playlist links: a link can now open a playlist at its first piece (\"Open a playlist\u2026\" when placing it). The links menu shows its choices as buttons, and moves above the keyboard as soon as you tap the search box."
 }
