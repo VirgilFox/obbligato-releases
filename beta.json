@@ -1,6 +1,6 @@
 {
-  "versionCode": 316,
-  "versionName": "3.16",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.16/obbligato-3.16.apk",
-  "notes": "Playlist links: a link can now open a playlist at its first piece (\"Open a playlist\u2026\" when placing it). The links menu shows its choices as buttons, and moves above the keyboard as soon as you tap the search box."
+  "versionCode": 317,
+  "versionName": "3.17",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.17/obbligato-317.apk",
+  "notes": "Updates no longer land late: a new update cancels any earlier one still waiting, and opening the app cancels anything left over."
 }
