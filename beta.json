@@ -1,6 +1,6 @@
 {
-  "versionCode": 322,
-  "versionName": "3.22",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.22/obbligato-322.apk",
-  "notes": "**Test build: extra logging for gaps in lines.** Records each piece of a pen stroke and where your hand touches, so we can see why lines break while your hand rests on the screen. Nothing else changes."
+  "versionCode": 323,
+  "versionName": "3.23",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.23/obbligato-323.apk",
+  "notes": "**No more gaps in lines.** The pen sensor sometimes loses the pen for a split second mid-line, leaving a gap. The line is now joined across it."
 }
