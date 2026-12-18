@@ -1,6 +1,6 @@
 {
-  "versionCode": 319,
-  "versionName": "3.19",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.19/obbligato-319.apk",
-  "notes": "Turning the page right after leaving edit mode now works, instead of keeping you in edit mode. A quick two-finger tap in the middle still switches tools."
+  "versionCode": 320,
+  "versionName": "3.20",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.20/obbligato-320.apk",
+  "notes": "**A gesture can open a piece.** In Settings > Gestures, pick \"Open a piece…\" for any gesture and choose the piece. That gesture then brings up the same piece from anywhere."
 }
