@@ -1,6 +1,6 @@
 {
-  "versionCode": 320,
-  "versionName": "3.20",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.20/obbligato-320.apk",
-  "notes": "**A gesture can open a piece.** In Settings > Gestures, pick \"Open a piece…\" for any gesture and choose the piece. That gesture then brings up the same piece from anywhere."
+  "versionCode": 321,
+  "versionName": "3.21",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.21/obbligato-321.apk",
+  "notes": "**Your hand no longer leaves edit mode or undoes a stroke while you write.** A touch is ignored while the pen is hovering over the page, and on a paired set, while you're writing on the other tablet."
 }
