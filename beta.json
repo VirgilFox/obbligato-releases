@@ -1,6 +1,6 @@
 {
-  "versionCode": 323,
-  "versionName": "3.23",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.23/obbligato-323.apk",
-  "notes": "**No more gaps in lines.** The pen sensor sometimes loses the pen for a split second mid-line, leaving a gap. The line is now joined across it."
+  "versionCode": 324,
+  "versionName": "3.24",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.24/obbligato-324.apk",
+  "notes": "**The secondary is ready to write sooner after a tool change.** It no longer resets the pen three times for each tool you pick on the main tablet."
 }
