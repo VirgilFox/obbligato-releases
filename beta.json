@@ -1,6 +1,6 @@
 {
-  "versionCode": 325,
-  "versionName": "3.25",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.25/obbligato-325.apk",
-  "notes": "**Test build: more logging for gaps in lines.** Records every time the app switches the pen sensor off and on, to find out whether that's what breaks lines right after a tool change."
+  "versionCode": 326,
+  "versionName": "3.26",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.26/obbligato-326.apk",
+  "notes": "**No more gaps from writing right after erasing or switching tools.** The app briefly resets the pen after an erase or a tool change. If you were already writing, that reset broke your line. It now waits until you lift the pen."
 }
