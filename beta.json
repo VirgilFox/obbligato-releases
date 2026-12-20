@@ -1,6 +1,6 @@
 {
-  "versionCode": 327,
-  "versionName": "3.27",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.27/obbligato-327.apk",
-  "notes": "**Add hymns to a playlist by number.** Open a playlist and tap \"+ Add hymns\", then type each hymn number and tap Add. Each hymn plays on its own, in order, and the playlist stops after the last one. Shows only when a book is tagged Hymnal."
+  "versionCode": 328,
+  "versionName": "3.28",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.28/obbligato-328.apk",
+  "notes": "**Hymns in a playlist no longer show the next hymn's first page.** In a hymnal where each hymn starts on a new page, a hymn now ends on its own last page."
 }
