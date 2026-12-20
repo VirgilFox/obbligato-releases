@@ -1,6 +1,6 @@
 {
-  "versionCode": 329,
-  "versionName": "3.29",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.29/obbligato-329.apk",
-  "notes": "**Two-page hymns in a playlist stop on their own last page.** In two-page view, a spread showing only the next hymn's first page is skipped."
+  "versionCode": 330,
+  "versionName": "3.30",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.30/obbligato-330.apk",
+  "notes": "**Hymns in a playlist always show the page after their last page again.** 3.29 could hide a hymn's last line, so it is undone."
 }
