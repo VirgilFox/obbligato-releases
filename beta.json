@@ -1,6 +1,6 @@
 {
-  "versionCode": 330,
-  "versionName": "3.30",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.30/obbligato-330.apk",
-  "notes": "**Hymns in a playlist always show the page after their last page again.** 3.29 could hide a hymn's last line, so it is undone."
+  "versionCode": 331,
+  "versionName": "3.31",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.31/obbligato-331.apk",
+  "notes": "**Links can find a piece inside a collection by name.** Type its name in the link's piece search. It shows with its book's name; tap it to link straight to its page."
 }
