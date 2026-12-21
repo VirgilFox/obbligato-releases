@@ -1,6 +1,6 @@
 {
-  "versionCode": 332,
-  "versionName": "3.32",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.32/obbligato-332.apk",
-  "notes": "**Collection contents now reach the secondary.** The main tablet sends every book's contents list when the tablets connect, and any change straight away. The link search also hides pieces from collections when the Library's filter hides them."
+  "versionCode": 333,
+  "versionName": "3.33",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.33/obbligato-333.apk",
+  "notes": "**Page rotation, straightening and bookmark list order now go across in Library Sync.** Before, they only reached the other tablet over the live paired link."
 }
