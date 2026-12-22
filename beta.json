@@ -1,6 +1,6 @@
 {
-  "versionCode": 334,
-  "versionName": "3.34",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.34/obbligato-334.apk",
-  "notes": "**Tags, stars, covers and playlists go straight to the other tablet.** No Library Sync needed for these when the tablets are paired. A tag removed on one tablet is now removed on the other too. The link menu's piece list also opens faster: starred pieces and your 20 most recent, with typing searching everything."
+  "versionCode": 335,
+  "versionName": "3.35",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.35/obbligato-335.apk",
+  "notes": "**Import from Google Drive.** Tap Import, then From Google Drive, to browse your Drive in a window and import PDFs. Star folders to keep them at the top, and save shared links as folders."
 }
