@@ -1,6 +1,6 @@
 {
-  "versionCode": 346,
-  "versionName": "3.46",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.46/obbligato-346.apk",
-  "notes": "**Wi-Fi reminder on the secondary,** in the Library and now on the logo screen at startup. A Wi-Fi network can interrupt transfers. When a transfer fails, the message says what to check."
+  "versionCode": 347,
+  "versionName": "3.47",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.47/obbligato-347.apk",
+  "notes": "**Fixed: the gear in the Library ran off the edge.** The logo now makes room for the buttons.\n\n**Wi-Fi reminder on the secondary,** in the Library and on the logo screen at startup."
 }
