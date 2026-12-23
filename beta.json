@@ -1,6 +1,6 @@
 {
-  "versionCode": 341,
-  "versionName": "3.41",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.41/obbligato-341.apk",
-  "notes": "**The Library list starts higher.** The piece count moved up beside Filter, closing the gap under the search bar."
+  "versionCode": 342,
+  "versionName": "3.42",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.42/obbligato-342.apk",
+  "notes": "**Add hymns uses the number pad,** the same as Go to hymn, instead of the keyboard."
 }
