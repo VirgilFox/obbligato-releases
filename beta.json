@@ -1,6 +1,6 @@
 {
-  "versionCode": 343,
-  "versionName": "3.43",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.43/obbligato-343.apk",
-  "notes": "**Starts at top of page,** a new switch in the hymn index builder. Turn it on for a hymn that begins at the very top of its page, and the hymn before it stops on the page before instead of showing this one too.\n\n**Add hymns uses the number pad,** the same as Go to hymn, instead of the keyboard."
+  "versionCode": 344,
+  "versionName": "3.44",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.44/obbligato-344.apk",
+  "notes": "**Fixed: the secondary sometimes kept showing the previous piece** when a playlist opened a hymn or another part of a book.\n\n**Starts at top of page,** a new switch in the hymn index builder.\n\n**Add hymns uses the number pad.**"
 }
