@@ -1,6 +1,6 @@
 {
-  "versionCode": 344,
-  "versionName": "3.44",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.44/obbligato-344.apk",
-  "notes": "**Fixed: the secondary sometimes kept showing the previous piece** when a playlist opened a hymn or another part of a book.\n\n**Starts at top of page,** a new switch in the hymn index builder.\n\n**Add hymns uses the number pad.**"
+  "versionCode": 345,
+  "versionName": "3.45",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.45/obbligato-345.apk",
+  "notes": "**Wi-Fi reminder on the secondary.** If it is connected to a Wi-Fi network, the Library says so, since that can interrupt transfers. When a transfer fails, the message says what to check."
 }
