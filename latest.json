@@ -1,6 +1,6 @@
 {
-  "versionCode": 344,
-  "versionName": "3.44",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.44/obbligato-344.apk",
-  "notes": "Fixed: the secondary sometimes kept showing the previous piece when a playlist opened a hymn. New Starts at top of page switch in the hymn index builder, and Add hymns uses the number pad. Also: a bigger Christmas logo, and the Library list starts higher."
+  "versionCode": 347,
+  "versionName": "3.47",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.47/obbligato-347.apk",
+  "notes": "Fixed: the gear in the Library ran off the edge. New: the secondary reminds you if it is connected to a Wi-Fi network, since that can interrupt transfers, and a failed transfer now says what to check."
 }
