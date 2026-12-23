@@ -1,6 +1,6 @@
 {
-  "versionCode": 336,
-  "versionName": "3.36",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.36/obbligato-336.apk",
-  "notes": "**A cleaner Google Drive window.** Bigger, with the app's own buttons and icons. Tap the star to make a folder a favorite, the box to pick a PDF, and the cross to remove a saved place."
+  "versionCode": 337,
+  "versionName": "3.37",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.37/obbligato-337.apk",
+  "notes": "**Import from Dropbox.** Tap Import, then Dropbox, to browse your Dropbox and import PDFs. Star folders and save public Dropbox links as folders, just like Google Drive."
 }
