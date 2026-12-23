@@ -1,6 +1,6 @@
 {
-  "versionCode": 303,
-  "versionName": "3.03",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.03/obbligato-3.03.apk",
-  "notes": "Import PadMu, in the Library menu: brings in a PadMu library from its two backup files, with your handwriting exactly as you wrote it and each PadMu layer as its own layer. Pieces you already have keep everything and gain the PadMu handwriting as extra layers."
+  "versionCode": 339,
+  "versionName": "3.39",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.39/obbligato-339.apk",
+  "notes": "Import from Google Drive and Dropbox, with favorite folders, saved shared links and Sign out. Gestures can open a chosen piece, links can open a playlist, and hymns can be added to a playlist by number. Tags, stars, covers, playlists and page rotation now stay in step between paired tablets. And a Christmas Library logo until January 6."
 }
