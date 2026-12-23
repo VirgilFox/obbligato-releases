@@ -1,6 +1,6 @@
 {
-  "versionCode": 341,
-  "versionName": "3.41",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.41/obbligato-341.apk",
-  "notes": "Import from Google Drive and Dropbox, with favorite folders, saved shared links and Sign out. Gestures can open a chosen piece, links can open a playlist, and hymns can be added to a playlist by number. Tags, stars, covers, playlists and page rotation now stay in step between paired tablets. The Library list starts higher, and there's a Christmas Library logo until January 6."
+  "versionCode": 344,
+  "versionName": "3.44",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.44/obbligato-344.apk",
+  "notes": "Fixed: the secondary sometimes kept showing the previous piece when a playlist opened a hymn. New Starts at top of page switch in the hymn index builder, and Add hymns uses the number pad. Also: a bigger Christmas logo, and the Library list starts higher."
 }
