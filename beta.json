@@ -1,6 +1,6 @@
 {
-  "versionCode": 347,
-  "versionName": "3.47",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.47/obbligato-347.apk",
-  "notes": "**Fixed: the gear in the Library ran off the edge.** The logo now makes room for the buttons.\n\n**Wi-Fi reminder on the secondary,** in the Library and on the logo screen at startup."
+  "versionCode": 348,
+  "versionName": "3.48",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.48/obbligato-348.apk",
+  "notes": "**Tap a link again to close it.** When a link opens a piece on the secondary only, tapping the same link again closes that piece, the same as Rejoin. Both tablets need this version."
 }
