@@ -1,6 +1,6 @@
 {
-  "versionCode": 349,
-  "versionName": "3.49",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.49/obbligato-349.apk",
-  "notes": "**Search is back in Import.** The Google Drive and Dropbox windows have a search box that looks through your whole account, or through a shared link when you are inside one.\n\n**Copy to Layer,** a new tool in the sidebar. Circle ink or pistons with the pen, then pick the ink layer to copy them to. Undo takes the copy back."
+  "versionCode": 350,
+  "versionName": "3.50",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.50/obbligato-350.apk",
+  "notes": "Copy to Layer works on imported handwriting. Circle markings that came from PadMu or forScore and copy them to another ink layer, exactly as they look. Erasing the copy leaves the original alone. Both tablets need this version.\n\nUpdates and pieces should cross between tablets more reliably. The tablets now keep each other awake while they connect."
 }
