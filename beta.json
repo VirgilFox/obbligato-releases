@@ -1,6 +1,6 @@
 {
-  "versionCode": 350,
-  "versionName": "3.50",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.50/obbligato-350.apk",
-  "notes": "Copy to Layer works on imported handwriting. Circle markings that came from PadMu or forScore and copy them to another ink layer, exactly as they look. Erasing the copy leaves the original alone. Both tablets need this version.\n\nUpdates and pieces should cross between tablets more reliably. The tablets now keep each other awake while they connect."
+  "versionCode": 351,
+  "versionName": "3.51",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.51/obbligato-351.apk",
+  "notes": "**Links follow the 1x page turn.** A link to a page after a 1x turn now puts that page on the same tablet it lands on when you turn to it. Jumping with the page slider does the same.\n\n**Close all tabs closes everything,** including a piece open only on the secondary. It works from either tablet.\n\nAlso from 3.50, if you skipped it:\n\nCopy to Layer works on imported handwriting. Circle markings that came from PadMu or forScore and copy them to another ink layer, exactly as they look. Erasing the copy leaves the original alone. Both tablets need this version.\n\nUpdates and pieces should cross between tablets more reliably. The tablets now keep each other awake while they connect."
 }
