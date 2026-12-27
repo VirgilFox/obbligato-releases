@@ -1,6 +1,6 @@
 {
-  "versionCode": 347,
-  "versionName": "3.47",
-  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.47/obbligato-347.apk",
-  "notes": "Fixed: the gear in the Library ran off the edge. New: the secondary reminds you if it is connected to a Wi-Fi network, since that can interrupt transfers, and a failed transfer now says what to check."
+  "versionCode": 351,
+  "versionName": "3.51",
+  "url": "https://github.com/VirgilFox/obbligato-releases/releases/download/v3.51/obbligato-351.apk",
+  "notes": "**Copy to Layer,** a new tool in the sidebar. Circle ink or pistons with the pen, then pick the ink layer to copy them to. It also works on handwriting imported from PadMu or forScore.\n\n**Search is back in Import.** The Google Drive and Dropbox windows have a search box.\n\n**Links follow the 1x page turn,** and so does the page slider.\n\n**Two tablets:** tapping a secondary-only link again closes its piece. Close all tabs also closes a piece open only on the secondary. Updates and pieces cross between the tablets more reliably.\n\nBoth tablets need this version."
 }
